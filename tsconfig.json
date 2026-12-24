@@ -1,0 +1,7 @@
+{
+  "extends": "expo/tsconfig.base",
+  "exclude": ["node_modules", "supabase/functions"],
+  "compilerOptions": {
+    "strict": true
+  }
+}

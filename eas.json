@@ -1,0 +1,17 @@
+{
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://fzyjxluqdaypdbiefdpv.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_yLgoUraZ1fpYv0TCAoeyWg_3vhAWM-O"
+      }
+    }
+  },
+  "cli": {
+    "appVersionSource": "local"
+  }
+}

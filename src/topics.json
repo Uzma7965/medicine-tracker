@@ -1,0 +1,207 @@
+[
+  {
+    "topic": "Nutrition",
+    "title": "Nutrition",
+    "url": "https://medlineplus.gov/nutrition.html"
+  },
+  {
+    "topic": "Nutrition",
+    "title": "Child Nutrition",
+    "url": "https://medlineplus.gov/childnutrition.html"
+  },
+  {
+    "topic": "Nutrition",
+    "title": "Nutrition for Older Adults",
+    "url": "https://medlineplus.gov/nutritionforolderadults.html"
+  },
+  {
+    "topic": "Nutrition",
+    "title": "Nutritional Support",
+    "url": "https://medlineplus.gov/nutritionalsupport.html"
+  },
+  {
+    "topic": "Nutrition",
+    "title": "Pregnancy and Nutrition",
+    "url": "https://medlineplus.gov/pregnancyandnutrition.html"
+  },
+  {
+    "topic": "Nutrition",
+    "title": "Infant and Newborn Nutrition",
+    "url": "https://medlineplus.gov/infantandnewbornnutrition.html"
+  },
+  {
+    "topic": "Exercise and Physical Fitness",
+    "title": "Exercise and Physical Fitness",
+    "url": "https://medlineplus.gov/exerciseandphysicalfitness.html"
+  },
+  {
+    "topic": "Exercise and Physical Fitness",
+    "title": "Exercise for Older Adults",
+    "url": "https://medlineplus.gov/exerciseforolderadults.html"
+  },
+  {
+    "topic": "Exercise and Physical Fitness",
+    "title": "Exercise for Children",
+    "url": "https://medlineplus.gov/exerciseforchildren.html"
+  },
+  {
+    "topic": "Exercise and Physical Fitness",
+    "title": "Health Risks of an Inactive Lifestyle",
+    "url": "https://medlineplus.gov/healthrisksofaninactivelifestyle.html"
+  },
+  {
+    "topic": "Exercise and Physical Fitness",
+    "title": "Benefits of Exercise",
+    "url": "https://medlineplus.gov/benefitsofexercise.html"
+  },
+  {
+    "topic": "Exercise and Physical Fitness",
+    "title": "Sports Fitness",
+    "url": "https://medlineplus.gov/sportsfitness.html"
+  },
+  {
+    "topic": "Mental Health",
+    "title": "Older Adult Mental Health",
+    "url": "https://medlineplus.gov/olderadultmentalhealth.html"
+  },
+  {
+    "topic": "Mental Health",
+    "title": "Mental Health",
+    "url": "https://medlineplus.gov/mentalhealth.html"
+  },
+  {
+    "topic": "Mental Health",
+    "title": "Mental Disorders",
+    "url": "https://medlineplus.gov/mentaldisorders.html"
+  },
+  {
+    "topic": "Mental Health",
+    "title": "Child Mental Health",
+    "url": "https://medlineplus.gov/childmentalhealth.html"
+  },
+  {
+    "topic": "Mental Health",
+    "title": "Teen Mental Health",
+    "url": "https://medlineplus.gov/teenmentalhealth.html"
+  },
+  {
+    "topic": "Mental Health",
+    "title": "How to Improve Mental Health",
+    "url": "https://medlineplus.gov/howtoimprovementalhealth.html"
+  },
+  {
+    "topic": "Sleep",
+    "title": "Sleep Disorders",
+    "url": "https://medlineplus.gov/sleepdisorders.html"
+  },
+  {
+    "topic": "Sleep",
+    "title": "Sleep Apnea",
+    "url": "https://medlineplus.gov/sleepapnea.html"
+  },
+  {
+    "topic": "Sleep",
+    "title": "Healthy Sleep",
+    "url": "https://medlineplus.gov/healthysleep.html"
+  },
+  {
+    "topic": "Sleep",
+    "title": "How to Prevent Heart Disease",
+    "url": "https://medlineplus.gov/howtopreventheartdisease.html"
+  },
+  {
+    "topic": "Sleep",
+    "title": "Insomnia",
+    "url": "https://medlineplus.gov/insomnia.html"
+  },
+  {
+    "topic": "Sleep",
+    "title": "Snoring",
+    "url": "https://medlineplus.gov/snoring.html"
+  },
+  {
+    "topic": "Heart Health",
+    "title": "Heart Diseases",
+    "url": "https://medlineplus.gov/heartdiseases.html"
+  },
+  {
+    "topic": "Heart Health",
+    "title": "Heart Health Tests",
+    "url": "https://medlineplus.gov/hearthealthtests.html"
+  },
+  {
+    "topic": "Heart Health",
+    "title": "Heart Disease in Women",
+    "url": "https://medlineplus.gov/heartdiseaseinwomen.html"
+  },
+  {
+    "topic": "Heart Health",
+    "title": "Heart Attack",
+    "url": "https://medlineplus.gov/heartattack.html"
+  },
+  {
+    "topic": "Heart Health",
+    "title": "Coronary Artery Disease",
+    "url": "https://medlineplus.gov/coronaryarterydisease.html"
+  },
+  {
+    "topic": "Medicine Safety",
+    "title": "Medicines",
+    "url": "https://medlineplus.gov/medicines.html"
+  },
+  {
+    "topic": "Medicine Safety",
+    "title": "Over-the-Counter Medicines",
+    "url": "https://medlineplus.gov/overthecountermedicines.html"
+  },
+  {
+    "topic": "Medicine Safety",
+    "title": "Blood Pressure Medicines",
+    "url": "https://medlineplus.gov/bloodpressuremedicines.html"
+  },
+  {
+    "topic": "Medicine Safety",
+    "title": "Complementary and Integrative Medicine",
+    "url": "https://medlineplus.gov/complementaryandintegrativemedicine.html"
+  },
+  {
+    "topic": "Medicine Safety",
+    "title": "Cold and Cough Medicines",
+    "url": "https://medlineplus.gov/coldandcoughmedicines.html"
+  },
+  {
+    "topic": "Medicine Safety",
+    "title": "Diabetes Medicines",
+    "url": "https://medlineplus.gov/diabetesmedicines.html"
+  },
+  {
+    "topic": "Diabetes",
+    "title": "Diabetes",
+    "url": "https://medlineplus.gov/diabetes.html"
+  },
+  {
+    "topic": "Diabetes",
+    "title": "Diabetes Type 1",
+    "url": "https://medlineplus.gov/diabetestype1.html"
+  },
+  {
+    "topic": "Diabetes",
+    "title": "Diabetes Type 2",
+    "url": "https://medlineplus.gov/diabetestype2.html"
+  },
+  {
+    "topic": "Diabetes",
+    "title": "Diabetes and Pregnancy",
+    "url": "https://medlineplus.gov/diabetesandpregnancy.html"
+  },
+  {
+    "topic": "Diabetes",
+    "title": "Diabetes in Children and Teens",
+    "url": "https://medlineplus.gov/diabetesinchildrenandteens.html"
+  },
+  {
+    "topic": "Diabetes",
+    "title": "How to Prevent Diabetes",
+    "url": "https://medlineplus.gov/howtopreventdiabetes.html"
+  }
+]
