@@ -217,7 +217,7 @@ export default function Settings({ reminders, dbReady, logs, day, onLogout }: Pr
                 value={reminders.lead !== null} onValueChange={on => reminders.change(on ? 2 : null)}/>
             </View>
             <Text style={s.body}>{reminders.deviceHint}</Text>
-            {Platform.OS !== 'web' && reminders.lead === null && <Text style={s.body}>Turn on alarms here, even if you already enabled them in Chrome.</Text>}
+            {Platform.OS !== 'web' && reminders.lead === null && <Text style={s.body}>Enable alarms on this device separately from browser reminders.</Text>}
             {reminders.lead !== null && <>
               <Text style={s.title}>Early reminder</Text>
               <View style={{flexDirection:'row',gap:6,flexWrap:'wrap'}}>
@@ -304,8 +304,8 @@ export default function Settings({ reminders, dbReady, logs, day, onLogout }: Pr
                 <Text style={{fontWeight:'700',color:days===n?c.white:c.violet}}>{n} days</Text>
               </Pressable>)}
             </View>
-            {!dbReady ? <Text style={s.body}>Waiting for dose history...</Text> :
-              report.taken + report.skipped === 0 ? <Text style={s.body}>No doses marked taken or skipped in this period.</Text> : <>
+            {!dbReady ? <Text style={s.body}>Loading dose history...</Text> :
+              report.taken + report.skipped === 0 ? <Text style={s.body}>No doses were marked as taken or skipped during this period.</Text> : <>
                 <View style={{flexDirection:'row',gap:10}}>
                   {(['Taken','Skipped'] as const).map(status => <View key={status} style={{flex:1,borderRadius:14,padding:14,backgroundColor:status==='Taken'?c.greenLight:c.redLight}}>
                     <Text style={{fontSize:24,fontWeight:'800',color:status==='Taken'?c.green:c.red}}>{status==='Taken'?report.taken:report.skipped}</Text>

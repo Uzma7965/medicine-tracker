@@ -21,6 +21,8 @@ Deno.serve(async req => {
     const { password, confirmation } = await req.json();
     if (confirmation !== 'DELETE' || typeof password !== 'string' || !password) return reply(400);
     const check = await client.auth.signInWithPassword({ email: user.email, password });
+    if (check.error?.status === 429) return reply(429);
+    if (check.error && check.error.code !== 'invalid_credentials') return reply(503);
     if (check.error || check.data.user?.id !== user.id) return reply(403);
     // Never accept a target user ID from the request.
     const admin = createClient(url, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, options);

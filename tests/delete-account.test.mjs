@@ -15,7 +15,10 @@ test('account deletion requires a verified session, confirmation and matching pa
   function createClient() {
     return { auth: {
       getUser: async token => ({ data: { user: token === 'valid' ? { id: 'owner', email: 'example@example.org' } : null } }),
-      signInWithPassword: async ({password}) => ({data:{user:{id:password === 'correct' ? 'owner' : 'other'}}}),
+      signInWithPassword: async ({password}) => password === 'limited' ? {error:{status:429}}
+        : password === 'offline' ? {error:{status:500}}
+        : password === 'invalid' ? {error:{code:'invalid_credentials'}}
+        : ({data:{user:{id:password === 'correct' ? 'owner' : 'other'}}}),
       admin: { deleteUser: async id => { removed.push(id); return { error:null }; } },
     } };
   }
@@ -31,6 +34,9 @@ test('account deletion requires a verified session, confirmation and matching pa
   assert.equal(await invoke('invalid','correct','DELETE'),401);
   assert.equal(await invoke('valid','correct',''),400);
   assert.equal(await invoke('valid','wrong','DELETE'),403);
+  assert.equal(await invoke('valid','invalid','DELETE'),403);
+  assert.equal(await invoke('valid','limited','DELETE'),429);
+  assert.equal(await invoke('valid','offline','DELETE'),503);
   assert.deepEqual(removed,[]);
   assert.equal(await invoke('valid','correct','DELETE'),200);
   assert.deepEqual(removed,['owner']);
