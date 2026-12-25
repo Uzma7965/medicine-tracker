@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { ScrollView, Text, TextInput, StyleSheet, Pressable } from 'react-native';
+import { useEffect, useRef, useState, type ComponentRef } from 'react';
+import { Keyboard, KeyboardAvoidingView, Platform, ScrollView, Text, TextInput, StyleSheet, Pressable } from 'react-native';
 import AccountPanel from '../components/AccountPanel';
 import { Link, router } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -14,6 +14,24 @@ const titles = { login:'Sign in', signup:'Create your account', verify:'Verify y
 
 export default function Account({ signup, recovery, finish }: { signup?: boolean; recovery?: boolean; finish?: () => void }) {
   const { colors, gradients, typography, s } = useStyles();
+  const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
+  useEffect(() => {
+    if (Platform.OS === 'web') return;
+    let frame: number | undefined;
+    const listener = Keyboard.addListener('keyboardDidShow', () => {
+      // Wait for the resized scroll viewport before revealing the active field.
+      frame = requestAnimationFrame(() => {
+        const input = TextInput.State.currentlyFocusedInput();
+        if (input && Keyboard.isVisible()) {
+          scroll.current?.scrollResponderScrollNativeHandleToKeyboard(input, 32, true);
+        }
+      });
+    });
+    return () => {
+      listener.remove();
+      if (frame !== undefined) cancelAnimationFrame(frame);
+    };
+  }, []);
 
   const [mode, setMode] = useState<Mode>(recovery ? 'reset' : signup ? 'signup' : 'login');
   const [email, setEmail] = useState('');
@@ -97,7 +115,10 @@ export default function Account({ signup, recovery, finish }: { signup?: boolean
     : mode === 'recover' ? 'Verify and continue' : mode === 'reset' ? 'Update password' : 'Sign in';
 
   return <LinearGradient colors={gradients.page} style={{ flex:1 }}>
-    <ScrollView keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={s.page}>
+    <KeyboardAvoidingView style={{flex:1}} enabled={Platform.OS !== 'web'}
+      behavior={Platform.OS === 'ios' ? 'padding' : 'height'}>
+    <ScrollView ref={scroll} style={{flex:1}} keyboardShouldPersistTaps="handled"
+      keyboardDismissMode="none" contentContainerStyle={s.page}>
       <AccountPanel key={mode} signup={!!signup} busy={busy}
         split={mode === 'login' || mode === 'signup' || mode === 'forgot'}
         onBackToLogin={mode === 'forgot' ? () => change('login') : undefined}>
@@ -134,6 +155,7 @@ export default function Account({ signup, recovery, finish }: { signup?: boolean
         {!recovery && <Link replace href="/" style={s.link}>Back to welcome</Link>}
       </AccountPanel>
     </ScrollView>
+    </KeyboardAvoidingView>
   </LinearGradient>;
 }
 

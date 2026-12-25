@@ -40,3 +40,14 @@ yarn-error.*
 /ios
 /android
 *.apk
+
+# Local credentials and release artifacts
+.env
+.env.*
+!.env.example
+*.aab
+*.ipa
+*.keystore
+credentials.json
+.netlify/
+supabase/.temp/
